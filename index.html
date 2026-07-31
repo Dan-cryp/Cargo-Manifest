@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargo Manifest Validator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cargo Manifest Validator</h1>
+        <p>Validate and Process Cargo Manifests</p>
+    </header>
+
+    <main class="container">
+
+        <section class="manifest-form">
+
+            <h2>Create Manifest</h2>
+
+            <form id="manifestForm">
+
+                <div class="form-group">
+                    <label for="containerId">Container ID</label>
+                    <input
+                        type="number"
+                        id="containerId"
+                        placeholder="Enter Container ID"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Enter Destination"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="weight">Weight</label>
+                    <input
+                        type="number"
+                        id="weight"
+                        placeholder="Enter Weight"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="unit">Unit</label>
+
+                    <select id="unit">
+                        <option value="">Select Unit</option>
+                        <option value="kg">Kilograms (kg)</option>
+                        <option value="lb">Pounds (lb)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="hazmat">Hazardous Material</label>
+
+                    <select id="hazmat">
+                        <option value="">Select Option</option>
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">
+                    Process Manifest
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="results">
+
+            <h2>Processing Result</h2>
+
+            <pre id="output">
+Waiting for manifest...
+            </pre>
+
+        </section>
+        <section class="manifest-history">
+
+    <h2>Submitted Manifests</h2>
+
+    <div id="manifestList">
+        No manifests submitted yet.
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
