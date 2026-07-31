@@ -1,0 +1,180 @@
+/* ==========================
+   CSS VARIABLES
+========================== */
+
+:root {
+    --primary: #0077b6;
+    --primary-dark: #005f8a;
+    --header-bg: #003049;
+
+    --background: #eef3f8;
+    --card-bg: #ffffff;
+
+    --text: #333333;
+    --border: #d9d9d9;
+
+    --success: #7CFC00;
+
+    --shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+    --radius: 12px;
+
+    --transition: 0.3s ease;
+}
+
+/* ==========================
+   RESET
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.5;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    background: var(--header-bg);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header p {
+    margin-top: .5rem;
+}
+
+/* ==========================
+   MAIN CONTAINER
+========================== */
+
+.container {
+    width: min(90%, 900px);
+    margin: 2.5rem auto;
+}
+
+/* ==========================
+   CARD SECTIONS
+========================== */
+
+.manifest-form,
+.results {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.manifest-form h2,
+.results h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: .5rem;
+}
+
+input,
+select {
+    width: 100%;
+    padding: .85rem 1rem;
+    font-size: 1rem;
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    transition: border-color var(--transition);
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn {
+    width: 100%;
+    padding: .9rem;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--primary);
+    color: white;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background var(--transition);
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+}
+
+/* ==========================
+   OUTPUT
+========================== */
+
+pre {
+    background: #1f2937;
+    color: var(--success);
+
+    padding: 1.25rem;
+
+    border-radius: 8px;
+
+    min-height: 180px;
+
+    overflow-x: auto;
+
+    white-space: pre-wrap;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 1.5rem 1rem;
+    }
+
+    .manifest-form,
+    .results {
+        padding: 1.5rem;
+    }
+
+}
